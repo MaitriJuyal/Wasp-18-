@@ -1,1 +1,3 @@
-# Wasp-18-
+Here is a quick program I wrote, to find the planet WASP - 18, using the real brightness data from the Nasa's Tess telescope. 
+It downloads about 27 days of brightness measurements for the star and cleans the data by removing missing values and flattening slow changes in the star's brightness. Then it finds the planet's orbit using `for` loops and `if` statements. It tests 2,000 possible orbit lengths and scores how well each one lines up with the dips in brightness.
+My program found an orbital period of 0.941 days and this matches the NASA Exoplanet Archive value of 0.94145 days to three decimal places.
